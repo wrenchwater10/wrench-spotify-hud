@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "spotifyhud",
+	"version": "1.0.0+26.3",
+	"name": "Wrench's Spotify HUD",
+	"description": "Spotify Now Playing card and synced Spotify lyrics on the HUD.",
+	"authors": [
+		"wrenchwater10"
+	],
+	"license": "GPL-3.0-or-later",
+	"environment": "client",
+	"icon": "assets/spotifyhud/icon.png",
+	"entrypoints": {
+		"client": [
+			"com.wrench.spotifyhud.SpotifyHudMod"
+		],
+		"modmenu": [
+			"com.wrench.spotifyhud.gui.SpotifyHudModMenu"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": ">=21.0.2"
+	}
+}
