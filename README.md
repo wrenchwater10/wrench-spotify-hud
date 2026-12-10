@@ -3,7 +3,9 @@
 A client-side Fabric mod for Minecraft 26.3. It shows the song that plays in Spotify, and the synced
 lyrics, on top of the game HUD.
 
-![Wrench's Spotify HUD icon](src/main/resources/assets/spotifyhud/icon.png)
+<p align="center">
+  <img src="src/main/resources/assets/spotifyhud/icon.png" alt="Wrench's Spotify HUD icon" />
+</p>
 
 ## What it shows
 
